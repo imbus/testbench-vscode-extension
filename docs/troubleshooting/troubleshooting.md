@@ -50,22 +50,56 @@ update the TestBench server.
 
 ### Newer than the supported version
 
-A server newer than the supported version is not known to be incompatible — the extension simply
-has no information about it, because the next breaking change to the TestBench API is unknown at the
-time an extension version is built. The extension therefore only warns and lets you continue
-working; you decide whether to look for an extension update.
+After login, a warning like this can appear in the lower right corner of VS Code:
 
-The warning names the installed extension version, the detected TestBench version and the newest
-TestBench version the extension supports, and it appears once per server version per VS Code window rather
-than on every subsequent action.
+> Connected TestBench server 4.3.01 is newer than TestBench 4.2, the newest version supported by
+> TestBench extension 1.4.0. You can keep working; if something behaves unexpectedly, an extension
+> update may be required.
 
-Its **Check for Extension Updates** action runs VS Code's own check for extension updates and opens
-the extension page. The extension does not query the Marketplace itself: at the moment the warning
-appears, an extension version supporting your TestBench version usually does not exist yet.
+The version numbers in the message are examples. The warning shows the version of your TestBench
+server, the newest TestBench version the extension supports, and the installed extension version.
 
-If you see this warning, you are typically running with extension auto-update switched off. Enable
-**Extensions: Auto Update** in VS Code to receive a supporting extension version as soon as it is
-published.
+#### What the warning means
+
+Your TestBench server is newer than the extension. When this extension version was released, your
+TestBench version did not exist yet, so the extension has not been tested with it.
+
+The warning is not an error and does not mean that something is broken:
+
+- You are signed in and can work as usual.
+- The warning does not change any data, either in TestBench or in your workspace.
+- Most TestBench updates do not change the interface the extension uses. In many cases everything
+  keeps working.
+
+There is one risk. A newer TestBench version may have changed parts of its interface. If it has,
+single functions of the extension can fail or behave differently, for example test generation,
+keyword synchronization or uploading execution results. The warning tells you where to look first if
+this happens.
+
+The warning appears once per TestBench server version and VS Code window. It does not appear again
+on every action. After a VS Code restart or in a new window, it appears again on the next login.
+
+#### What to do
+
+1. Keep working.
+2. To look for a newer extension version, select **Check for Extension Updates** in the warning.
+   VS Code then checks for extension updates and opens the page of the TestBench extension. If an
+   update is offered there, install it.
+3. If no update is available yet, an extension version for your TestBench version has not been
+   published yet. This is normal shortly after a TestBench release. Keep working with the installed
+   version.
+4. If a function of the extension fails, check for an extension update first. If no update is
+   available, report the problem together with the TestBench version and the extension version
+   shown in the warning.
+
+To get a supporting extension version as soon as it is published, keep **Extensions: Auto Update**
+switched on in the VS Code settings. If auto update is switched off, check for updates yourself
+after every TestBench update.
+
+:::note
+The extension does not ask the Marketplace for updates itself. **Check for Extension Updates** uses
+the update check that is built into VS Code.
+:::
 
 ## Reset and recovery actions
 

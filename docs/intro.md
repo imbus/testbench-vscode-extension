@@ -12,9 +12,12 @@ With the extension, you can browse TestBench projects, test object versions (TOV
 ## Core requirements
 
 - Visual Studio Code 1.101.0 or newer
-- Python 3.10 or newer
+- Python 3.11 or newer
 - TestBench 4.1 – 4.2
 - Open VS Code workspace folder (required for write operations)
+
+A TestBench server newer than 4.2 shows a warning after login, but you can keep working. See
+[TestBench server version check](troubleshooting/troubleshooting.md#testbench-server-version-check).
 
 The extension auto-installs these dependencies:
 

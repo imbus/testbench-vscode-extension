@@ -6,9 +6,13 @@ title: Installation
 ## Requirements
 
 - Visual Studio Code 1.101.0 or newer
-- Python 3.10 or newer
+- Python 3.11 or newer
 - TestBench 4.1 – 4.2
 - Open VS Code workspace folder (required for write operations)
+
+The extension checks the TestBench server version on every login. A server older than TestBench 4.1
+is refused. A server newer than TestBench 4.2 only shows a warning, and you can keep working. See
+[TestBench server version check](../troubleshooting/troubleshooting.md#testbench-server-version-check).
 
 ## Install the extension
 
