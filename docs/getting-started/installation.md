@@ -64,7 +64,6 @@ the target machine: VS Code refuses to install an extension version that is too 
 1. Find out the VS Code version of the target machine under **Help > About** or with
    `code --version`.
 2. Select the newest RobotCode version that supports this VS Code version:
-
     | VS Code version | RobotCode version |
     | --------------- | ----------------- |
     | 1.131 or newer  | 2.9               |
@@ -72,7 +71,6 @@ the target machine: VS Code refuses to install an extension version that is too 
     | 1.108 – 1.126   | 2.7               |
     | 1.103 – 1.107   | 2.2               |
     | 1.101 – 1.102   | 2.0               |
-
 3. Select the newest release version of the Python and Python Debugger extensions. Their 2026
    versions run on every VS Code version that the TestBench extension supports.
 
@@ -83,24 +81,18 @@ TestBench extension, test generation, result import and keyword synchronization 
 
 Use one of these combinations if you do not want to select the versions yourself:
 
-| RobotCode | Python               | Python Debugger      | Minimum VS Code version | Status         |
-| --------- | -------------------- | -------------------- | ----------------------- | -------------- |
-| 2.9.0     | 2026.14.0            | 2026.6.0             | 1.131                   | In use         |
-| 2.8.0     | 2026.10.0            | 2026.6.0             | 1.127                   | Startup tested |
-| 2.7.0     | 2026.8.0             | 2026.6.0             | 1.108                   | Startup tested |
-| 2.6.2     | 2026.6.0             | 2026.6.0             | 1.108                   | Startup tested |
-| 2.5.1     | 2026.4.0             | 2026.4.0             | 1.108                   | Startup tested |
-| 2.2.0     | 2026.14.0            | 2026.6.0             | 1.103                   | Startup tested |
-| 2.2       | 2026.7 (pre-release) | 2026.7 (pre-release) | 1.103                   | In use         |
-| 2.0.4     | 2026.14.0            | 2026.6.0             | 1.101                   | Startup tested |
+| RobotCode | Python    | Python Debugger | Minimum VS Code version |
+| --------- | --------- | --------------- | ----------------------- |
+| 2.9.0     | 2026.14.0 | 2026.6.0        | 1.131                   |
+| 2.8.0     | 2026.10.0 | 2026.6.0        | 1.127                   |
+| 2.7.0     | 2026.8.0  | 2026.6.0        | 1.108                   |
+| 2.6.2     | 2026.6.0  | 2026.6.0        | 1.108                   |
+| 2.5.1     | 2026.4.0  | 2026.4.0        | 1.108                   |
+| 2.2.0     | 2026.14.0 | 2026.6.0        | 1.103                   |
+| 2.0.4     | 2026.14.0 | 2026.6.0        | 1.101                   |
 
-- **In use**: The combination is used in daily work with the TestBench extension.
-- **Startup tested**: With TestBench extension 0.6.5 on VS Code 1.151, all extensions start, the Python
-  interpreter is found and RobotCode reads Robot Framework files. Work with a TestBench server was
-  not tested.
-
-With a startup-tested combination or versions that are not listed, check after the installation that
-you can generate tests, run them and import the results.
+You can also combine other versions. In any case, check after the installation that you can generate
+tests, run them and import the results.
 
 ## Next steps
 
