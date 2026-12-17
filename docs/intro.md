@@ -24,6 +24,9 @@ The extension auto-installs these dependencies:
 - Python extension (`ms-python.python`)
 - RobotCode extension (`d-biehl.robotcode`)
 
+For machines without marketplace access and for compatible versions, see
+[Install without internet access](getting-started/installation.md#install-without-internet-access).
+
 ## Repository
 
 See the source code of the extension in the

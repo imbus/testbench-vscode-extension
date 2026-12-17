@@ -22,6 +22,8 @@ The following extensions are automatically installed as dependencies when you in
 - **Python extension** (`ms-python.python`) - Required for Python support
 - **RobotCode extension** (`d-biehl.robotcode`) - Required for Robot Framework test execution
 
+Without access to a marketplace, install the extensions from VSIX files. See [Install without internet access](https://github.com/imbus/testbench-vscode-extension/blob/main/docs/getting-started/installation.md#install-without-internet-access) for the steps and compatible versions.
+
 ## Quick Start
 
 ### Login to TestBench
