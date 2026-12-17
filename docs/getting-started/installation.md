@@ -79,18 +79,28 @@ the target machine: VS Code refuses to install an extension version that is too 
 Avoid very old versions. If the Python extension cannot provide the Python interpreter to the
 TestBench extension, test generation, result import and keyword synchronization do not work.
 
-### Proven version combinations
+### Compatible version combinations
 
-The following combinations are already in use with the TestBench extension and work together. Use one
-of them if you want to rely on a proven setup:
+Use one of these combinations if you do not want to select the versions yourself:
 
-| RobotCode | Python               | Python Debugger      | Minimum VS Code version |
-| --------- | -------------------- | -------------------- | ----------------------- |
-| 2.9       | 2026.14              | 2026.6               | 1.131                   |
-| 2.2       | 2026.7 (pre-release) | 2026.7 (pre-release) | 1.103                   |
+| RobotCode | Python               | Python Debugger      | Minimum VS Code version | Status         |
+| --------- | -------------------- | -------------------- | ----------------------- | -------------- |
+| 2.9.0     | 2026.14.0            | 2026.6.0             | 1.131                   | In use         |
+| 2.8.0     | 2026.10.0            | 2026.6.0             | 1.127                   | Startup tested |
+| 2.7.0     | 2026.8.0             | 2026.6.0             | 1.108                   | Startup tested |
+| 2.6.2     | 2026.6.0             | 2026.6.0             | 1.108                   | Startup tested |
+| 2.5.1     | 2026.4.0             | 2026.4.0             | 1.108                   | Startup tested |
+| 2.2.0     | 2026.14.0            | 2026.6.0             | 1.103                   | Startup tested |
+| 2.2       | 2026.7 (pre-release) | 2026.7 (pre-release) | 1.103                   | In use         |
+| 2.0.4     | 2026.14.0            | 2026.6.0             | 1.101                   | Startup tested |
 
-You can also combine other versions. In that case, check after the installation that you can generate
-tests, run them and import the results.
+- **In use**: The combination is used in daily work with the TestBench extension.
+- **Startup tested**: With TestBench extension 0.6.5 on VS Code 1.151, all extensions start, the Python
+  interpreter is found and RobotCode reads Robot Framework files. Work with a TestBench server was
+  not tested.
+
+With a startup-tested combination or versions that are not listed, check after the installation that
+you can generate tests, run them and import the results.
 
 ## Next steps
 
