@@ -79,14 +79,18 @@ the target machine: VS Code refuses to install an extension version that is too 
 Avoid very old versions. If the Python extension cannot provide the Python interpreter to the
 TestBench extension, test generation, result import and keyword synchronization do not work.
 
-These combinations are known to work. Other combinations have not been tested individually:
+### Proven version combinations
 
-| RobotCode | Python    | Python Debugger |
-| --------- | --------- | --------------- |
-| 2.9       | 2026.14   | 2026.6          |
-| 2.2       | 2026.7 \* | 2026.7 \*       |
+The following combinations are already in use with the TestBench extension and work together. Use one
+of them if you want to rely on a proven setup:
 
-\* Only published as a pre-release version.
+| RobotCode | Python               | Python Debugger      | Minimum VS Code version |
+| --------- | -------------------- | -------------------- | ----------------------- |
+| 2.9       | 2026.14              | 2026.6               | 1.131                   |
+| 2.2       | 2026.7 (pre-release) | 2026.7 (pre-release) | 1.103                   |
+
+You can also combine other versions. In that case, check after the installation that you can generate
+tests, run them and import the results.
 
 ## Next steps
 
