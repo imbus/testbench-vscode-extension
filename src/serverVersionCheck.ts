@@ -16,7 +16,7 @@ import { EXTENSION_ID } from "./constants";
 /** The oldest TestBench server version (major.minor) this extension supports. */
 export const MIN_TESTBENCH_SERVER_VERSION = "4.1";
 /** The newest TestBench server version (major.minor) this extension is built against. */
-export const MAX_TESTBENCH_SERVER_VERSION = "4.2";
+export const MAX_TESTBENCH_SERVER_VERSION = "5.0";
 const SUPPORTED_TESTBENCH_SERVER_VERSIONS = `${MIN_TESTBENCH_SERVER_VERSION} - ${MAX_TESTBENCH_SERVER_VERSION}`;
 
 /** Label of the notification action that runs VS Code's own extension update check. */

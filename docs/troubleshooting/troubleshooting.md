@@ -26,7 +26,7 @@ title: Troubleshooting
 
 On every login the extension reads the version of the TestBench server and compares its major and
 minor version with the range of TestBench versions the installed extension supports (currently
-`4.1` – `4.2`). The patch version is ignored, so extension support for TestBench `4.1` also covers
+`4.1` – `5.0`). The patch version is ignored, so extension support for TestBench `4.1` also covers
 server version `4.1.03`.
 
 The check exists because the extension updates itself automatically while a TestBench installation
@@ -52,7 +52,7 @@ update the TestBench server.
 
 After login, a warning like this can appear in the lower right corner of VS Code:
 
-> Connected TestBench server 4.3.01 is newer than TestBench 4.2, the newest version supported by
+> Connected TestBench server 5.1.01 is newer than TestBench 5.0, the newest version supported by
 > TestBench extension 1.4.0. You can keep working; if something behaves unexpectedly, an extension
 > update may be required.
 

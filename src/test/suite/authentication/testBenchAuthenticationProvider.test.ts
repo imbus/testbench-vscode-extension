@@ -50,7 +50,7 @@ suite("TestBenchAuthenticationProvider Test Suite", function () {
     });
 
     suite("validateServerVersion", () => {
-        for (const version of ["4.1", "4.1.03", "4.2", "4.2.1"]) {
+        for (const version of ["4.1", "4.1.03", "4.2", "4.2.1", "4.3", "5.0", "5.0.2"]) {
             test(`should accept supported version ${version}`, async () => {
                 await validateServerVersion(version, false);
                 assert.ok(testEnv.vscodeMocks.showErrorMessageStub.notCalled);
@@ -65,7 +65,7 @@ suite("TestBenchAuthenticationProvider Test Suite", function () {
             });
         }
 
-        for (const version of ["4.3", "5.0"]) {
+        for (const version of ["5.1", "6.0"]) {
             test(`should only warn about newer version ${version}`, async () => {
                 await validateServerVersion(version, false);
                 assert.ok(testEnv.vscodeMocks.showErrorMessageStub.notCalled);
@@ -80,15 +80,15 @@ suite("TestBenchAuthenticationProvider Test Suite", function () {
         });
 
         test("should offer an extension update check for newer servers", async () => {
-            await validateServerVersion("4.3", false);
+            await validateServerVersion("5.1", false);
             const args = testEnv.vscodeMocks.showWarningMessageStub.firstCall.args;
-            assert.ok(args[0].includes("4.3"));
+            assert.ok(args[0].includes("5.1"));
             assert.strictEqual(args[1], CHECK_FOR_UPDATES_ACTION);
         });
 
         test("should warn about a newer server only once", async () => {
-            await validateServerVersion("4.3", false);
-            await validateServerVersion("4.3.1", false);
+            await validateServerVersion("5.1", false);
+            await validateServerVersion("5.1.1", false);
             assert.ok(testEnv.vscodeMocks.showWarningMessageStub.calledOnce);
         });
 
