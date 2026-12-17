@@ -46,18 +46,40 @@ cannot download missing dependencies there, so you need all four files:
 | RobotCode       | `d-biehl.robotcode`         | Same for all          |
 | TestBench       | `imbus.testbench-extension` | Same for all          |
 
-1. On a machine with internet access, find each extension in the Extensions view of VS Code.
+1. [Choose the extension versions](#choose-the-extension-versions) that fit the target machine.
+2. On a machine with internet access, find each extension in the Extensions view of VS Code.
    Right-click it and select **Download Specific Version VSIX...**. If you are asked for a platform,
    select the one of the target machine, for example Windows x64.
-2. Copy the files to the target machine.
-3. In the Extensions view of the target machine, open the **...** menu and select
+3. Copy the files to the target machine.
+4. In the Extensions view of the target machine, open the **...** menu and select
    **Install from VSIX...**. Install the files in the order of the table.
-4. Reload VS Code and verify that all four extensions are enabled.
+5. Reload VS Code and verify that all four extensions are enabled.
 
-### Compatible extension versions
+### Choose the extension versions
 
-The TestBench extension does not enforce specific versions of its dependencies. These combinations
-are known to work:
+The TestBench extension does not require a minimum version of the Python, Python Debugger or
+RobotCode extension. They only have to be installed and enabled. The limit is the VS Code version on
+the target machine: VS Code refuses to install an extension version that is too new for it.
+
+1. Find out the VS Code version of the target machine under **Help > About** or with
+   `code --version`.
+2. Select the newest RobotCode version that supports this VS Code version:
+
+    | VS Code version | RobotCode version |
+    | --------------- | ----------------- |
+    | 1.131 or newer  | 2.9               |
+    | 1.127 – 1.130   | 2.8               |
+    | 1.108 – 1.126   | 2.7               |
+    | 1.103 – 1.107   | 2.2               |
+    | 1.101 – 1.102   | 2.0               |
+
+3. Select the newest release version of the Python and Python Debugger extensions. Their 2026
+   versions run on every VS Code version that the TestBench extension supports.
+
+Avoid very old versions. If the Python extension cannot provide the Python interpreter to the
+TestBench extension, test generation, result import and keyword synchronization do not work.
+
+These combinations are known to work. Other combinations have not been tested individually:
 
 | RobotCode | Python    | Python Debugger |
 | --------- | --------- | --------------- |
@@ -65,20 +87,6 @@ are known to work:
 | 2.2       | 2026.7 \* | 2026.7 \*       |
 
 \* Only published as a pre-release version.
-
-Versions between these combinations (RobotCode 2.2 – 2.9, Python 2026.7 – 2026.14, Python Debugger
-2026.6 – 2026.7) are expected to work but have not been tested individually. If you are free to
-choose, use one of the combinations listed above.
-
-RobotCode also determines the minimum VS Code version. VS Code refuses to install a RobotCode version
-that is too new for it:
-
-| RobotCode | Minimum VS Code version |
-| --------- | ----------------------- |
-| 2.9       | 1.131.0                 |
-| 2.8       | 1.127.0                 |
-| 2.3 – 2.7 | 1.108.0                 |
-| 2.2       | 1.103.0                 |
 
 ## Next steps
 
